@@ -49,5 +49,6 @@ Spring Boot 4 새 명명(`spring-boot-starter-webmvc`, `spring-boot-h2console`) 
 - 3단원(@Bean 빈 1개 등록 + 생성자 주입 공유, actuator 추가): ✅ 완료(빈 1회 생성 증명).
 - 4단원(@Service=@Component + 컴포넌트 스캔 자동 등록, AppConfig @Bean 삭제): ✅ 완료.
 - 5단원(같은 타입 빈 2개 @Bean 등록, 이름/@Qualifier로 v2 선택 주입): ✅ 완료(v2 출력 증명).
-- **다음: 6단원 — @Component 최대한 많이, @Bean은 최소한으로 (원칙 정리).**
+- 6단원(@Repository 자동등록 + @Bean은 값(int 55)만, 의존성 그래프): ✅ 완료(v55 주입 증명).
+- **다음: 7단원 — ApplicationRunner (스프링부트 시작 시 run 자동 실행).**
 - 상세 진도표는 `note/README.md` 참조.
