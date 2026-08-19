@@ -46,5 +46,6 @@ Spring Boot 4 새 명명(`spring-boot-starter-webmvc`, `spring-boot-h2console`) 
 ## 진행 상태
 - 1단원(프로젝트 세팅): ✅ 완료. 스캐폴드 + 원격 + 자동화 세팅 완료.
 - 2단원(컨트롤러 2개 + PersonService, new 직접 생성): ✅ 완료(검증/커밋됨).
-- **다음: 3단원 — `@Bean`으로 personService 빈 1개 등록 + 생성자 주입으로 공유.**
+- 3단원(@Bean 빈 1개 등록 + 생성자 주입 공유, actuator 추가): ✅ 완료(빈 1회 생성 증명).
+- **다음: 4단원 — 직접 만든 단순 클래스는 `@Component`로 더 쉽게 빈 등록.**
 - 상세 진도표는 `note/README.md` 참조.
