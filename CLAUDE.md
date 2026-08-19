@@ -44,6 +44,7 @@ Spring Boot 4.0.6, Java 25(Temurin 25.0.3 설치됨), Gradle Kotlin DSL(wrapper)
 Spring Boot 4 새 명명(`spring-boot-starter-webmvc`, `spring-boot-h2console`) 사용.
 
 ## 진행 상태
-- 1단원(프로젝트 세팅): 완료. 스캐폴드 + 원격 + 자동화 세팅 완료.
-- **다음: 2단원(PersonService + 컨트롤러 2개, new로 직접 생성)부터 진행.**
+- 1단원(프로젝트 세팅): ✅ 완료. 스캐폴드 + 원격 + 자동화 세팅 완료.
+- 2단원(컨트롤러 2개 + PersonService, new 직접 생성): ✅ 완료(검증/커밋됨).
+- **다음: 3단원 — `@Bean`으로 personService 빈 1개 등록 + 생성자 주입으로 공유.**
 - 상세 진도표는 `note/README.md` 참조.

@@ -9,8 +9,8 @@
 |------|------|------|------|
 | 1 | 프로젝트 세팅 (Spring Boot 4 / Java 25 스캐폴드) | ✅ 완료 | 세팅 단원(코드 없음) |
 | 2 | 컨트롤러 2개 + PersonService, `new`로 직접 생성 | ✅ 완료 | [02](02-무식하게-직접-생성.md) |
-| 3 | `@Bean`으로 빈 등록, 생성자 주입 | ⏳ 다음 | |
-| 4 | `@Component`로 간편 빈 등록 | ⬜ 예정 | |
+| 3 | `@Bean`으로 빈 등록, 생성자 주입 | ✅ 완료 | [03](03-Bean-등록-생성자주입.md) |
+| 4 | `@Component`로 간편 빈 등록 | ⏳ 다음 | |
 | 5~10 | 빈 심화 (@Bean vs @Component, ApplicationRunner, @Order) | ⬜ 예정 | |
 | 11~16 | self 주입 · @Lazy · 프록시 개념 | ⬜ 예정 | |
 | 17~23 | 프록시 경유 빈 · @Transactional · this vs self | ⬜ 예정 | |
