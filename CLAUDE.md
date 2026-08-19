@@ -51,5 +51,6 @@ Spring Boot 4 새 명명(`spring-boot-starter-webmvc`, `spring-boot-h2console`) 
 - 5단원(같은 타입 빈 2개 @Bean 등록, 이름/@Qualifier로 v2 선택 주입): ✅ 완료(v2 출력 증명).
 - 6단원(@Repository 자동등록 + @Bean은 값(int 55)만, 의존성 그래프): ✅ 완료(v55 주입 증명).
 - 7단원(ApplicationRunner 구현체 @Bean 2개, 시작 시 run() 자동 2회): ✅ 완료(Started 직후 실행 확인).
-- **다음: 8단원 — @Order로 ApplicationRunner 실행 순서 제어.**
+- 8단원(@Order(1)/@Order(2)로 러너 실행 순서 뒤집기): ✅ 완료(Runner2 먼저 출력 증명).
+- **다음: 9단원 — 직접 구현한 클래스라면 @Bean보다 @Component가 더 편하다.**
 - 상세 진도표는 `note/README.md` 참조.
